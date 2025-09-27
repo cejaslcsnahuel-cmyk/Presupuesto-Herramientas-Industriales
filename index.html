@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Generador de Presupuestos</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <h1>Generador de Presupuestos</h1>
+
+  <div class="formulario">
+    <label for="cliente">Nombre y Apellido del Cliente:</label>
+    <input type="text" id="cliente" placeholder="Ej: Juan Pérez">
+
+    <fieldset class="productos-fieldset">
+      <legend>Productos</legend>
+      <div id="productos">
+        <div class="producto">
+          <select class="productoSelect">
+            <option value="">Seleccione herramienta</option>
+            <option value="Taladro">Taladro</option>
+            <option value="Amoladora">Amoladora</option>
+            <option value="Soldadora">Soldadora</option>
+            <option value="Compresor">Compresor</option>
+            <option value="Sierra Circular">Sierra Circular</option>
+            <option value="Martillo Demoledor">Martillo Demoledor</option>
+            <option value="Lijadora">Lijadora</option>
+            <option value="Cortadora de Plasma">Cortadora de Plasma</option>
+          </select>
+          <input type="number" placeholder="Cantidad" class="cantidad" min="1">
+          <input type="number" placeholder="Precio Unitario" class="precio" min="0">
+        </div>
+      </div>
+      <button id="agregar" type="button">+ Agregar Producto</button>
+    </fieldset>
+
+    <div class="botones">
+      <button id="calcular" type="button">Calcular Presupuesto</button>
+      <button type="button" onclick="window.print()">Imprimir / Exportar PDF</button>
+      <button id="descargarPDF" type="button">Descargar PDF</button>
+    </div>
+  </div>
+
+  <div class="resultado" id="resultado"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.8.2/jspdf.plugin.autotable.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
